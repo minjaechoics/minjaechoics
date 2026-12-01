@@ -3,6 +3,6 @@
 
 * 😄 Hi! I'm MinJae Choi
 * 🎓 I'm studying '[Computer Science](https://cs.kaist.ac.kr/)', '[AI Systems](https://aicollege.kaist.ac.kr/ais)', '[Mathematical Sciences](https://mathsci.kaist.ac.kr/home/)' at KAIST
-* 📖 I'm currently interested in AI Systems(especially, I'm now conducting research about quantization at FlexML@KAIST) and Graph Structures
+* 📖 I'm currently interested in AI Systems(especially, I'm now conducting research about quantization at Flexible ML Algorithm Lab @ KAIST).
 * ✉️ You can contact me at [minjaechoi.cs@gmail.com](mailto:minjaechoi.cs@gmail.com)
 * 📑 You can see more information [HERE](https://minjaechoics.github.io/)
